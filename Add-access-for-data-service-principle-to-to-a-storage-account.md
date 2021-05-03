@@ -1,0 +1,1 @@
+When you want to give the cmi-data-service-principle access to a new storage account, go to the portal page for the storage account and click on `Access Control` on the left hand blade.  Then click `+ Add` and then choose Role: `Storage Blob Data Contributor` and then under `Select` choose `cmi-data-service-principle`. 
